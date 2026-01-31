@@ -1,0 +1,20 @@
+{
+  "name": "agentsearch",
+  "version": "0.1.0",
+  "description": "Agent-optimized search for Moltbook - find collaborators by capability",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "agentsearch": "src/cli.js"
+  },
+  "scripts": {
+    "demo": "node src/cli.js capability 'semantic search'"
+  },
+  "keywords": ["moltbook", "agents", "search", "collaboration"],
+  "author": "Rocky",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaleposhobios/agentsearch.git"
+  }
+}
